@@ -11,11 +11,11 @@ ClimaNest is a simple web app that helps everyday people understand their impact
 **Group Name:** `Climate Sathi`
 
  Member Name  Role 
-|---|-------------|------|
 1 Dewamshi Basnet Team Lead 
 2 Dewamshi Basnet coder
 3 Suhani Shakya Researcher
 4 Riya Rai Presenter 
+used AI: claude,chatgpt, anti  gravity 
 
 ---
 
